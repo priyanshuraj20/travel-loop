@@ -84,29 +84,17 @@ Provides a centralized overview of journeys, trip statistics, and travel activit
 
 ---
 
-## 👥 Team Contributions
-
-Travel Loop was developed collaboratively, with team members contributing across different areas of application development.
-
 ### 1. Priyanshu Raj
 **Full-Stack Development & Integration**
-- Contributed to application development and overall project integration.
-- Worked on connecting different application modules.
-- Contributed to building the platform's core functionality.
+- Worked on Budget Management, Packing Checklist, frontend components, and application module integration.
 
-### 2. Pratyush Prakash
-**Backend Development**
-- Worked on backend development and API implementation.
-- Contributed to authentication and database integration.
-- Helped establish the application's backend functionality.
-
-### 3. Samiksha Lohia
+### 2. Samiksha Lohia
 **Frontend Development**
-- Contributed to frontend development and implementation.
-- Worked on building the user-facing interface.
-- Contributed to the overall frontend experience of the platform.
+- Contributed to frontend implementation, UI components, and responsive user interface development.
 
----
+### 3. Pratyush Prakash
+**Backend Development**
+- Worked on backend APIs, authentication, database models, and server-side functionality.
 
 ## 💡 Why We Built Travel Loop
 
