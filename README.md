@@ -21,7 +21,7 @@ The platform provides an intuitive and centralized workflow for planning journey
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - Next.js
