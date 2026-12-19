@@ -6,8 +6,6 @@ Travel Loop is a full-stack travel itinerary planning platform designed to help 
 
 The platform provides an intuitive and centralized workflow for planning journeys, tracking expenses, managing destinations, and maintaining personal travel journals.
 
-🚀 **Live Demo:** [Add Live Demo Link]
-
 ---
 
 ## ✨ Features
